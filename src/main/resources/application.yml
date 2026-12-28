@@ -39,11 +39,11 @@ app:
   admin:
     email: ${ADMIN_EMAIL:aasishsharma0901@gmail.com}
     password: ${ADMIN_PASSWORD:blue-river-tractor-481}
-mail:
-enabled: ${MAIL_ENABLED:false}
-provider: ${MAIL_PROVIDER:smtp}
-from: ${MAIL_FROM:${spring.mail.username:}}
-to: ${MAIL_TO:aasishsharma0808@gmail.com}
-resend-api-key: ${RESEND_API_KEY:}
-cors:
+  mail:
+    enabled: ${MAIL_ENABLED:false}
+    provider: ${MAIL_PROVIDER:smtp}
+    from: ${MAIL_FROM:${spring.mail.username:}}
+    to: ${MAIL_TO:aasishsharma0808@gmail.com}
+    resend-api-key: ${RESEND_API_KEY:}
+  cors:
     allowed-origins: ${CORS_ORIGINS:http://localhost:5173,http://localhost:4173}
